@@ -16,3 +16,7 @@
 - order of routes matters a lot
 - Postman test call
 - Write logic of GET, POST, PATCH, DELETE
+- Explore routing and use of ?, *, (), + in the routes
+- use of regex in routes /a/ , /.*fly$/
+- Reading the query params in routes
+- Reading the dynamic routes
