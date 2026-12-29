@@ -1,0 +1,9 @@
+- Create a repository
+- Initialize the repo
+- node_modules, package.json and package-lock.json
+- Install express
+- Create a server
+- Listen to port 3000
+- Write request handlers /test, /hello
+- Install nodemon and update script file
+- Difference b/w caret(^) and tilde(~)
