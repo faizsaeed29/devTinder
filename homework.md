@@ -7,3 +7,12 @@
 - Write request handlers /test, /hello
 - Install nodemon and update script file
 - Difference b/w caret(^) and tilde(~)
+
+- initialize git 
+- .gitignore
+- create remote repo on git 
+- Push all code to remote repo
+- Play with routes 
+- order of routes matters a lot
+- Postman test call
+- Write logic of GET, POST, PATCH, DELETE
