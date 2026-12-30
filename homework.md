@@ -47,9 +47,11 @@
 
 - Handle errors using app.use("/",(err, req, res, next)=>{})
 
-# Databases
+# Databases and Schema
 
 - Create a free cluster on mongodb
 - Install mongoose
 - Connect your application to the database clusterUrl/dbName
 - call the connectDb function and connect to the database before server listen
+- Create User Schema and user Model in model folder
+- Create /signup api and post some data
