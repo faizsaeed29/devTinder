@@ -1,3 +1,4 @@
+# Creating Server using express 
 - Create a repository
 - Initialize the repo
 - node_modules, package.json and package-lock.json
@@ -7,6 +8,8 @@
 - Write request handlers /test, /hello
 - Install nodemon and update script file
 - Difference b/w caret(^) and tilde(~)
+
+# Route handlers and http methods
 
 - initialize git 
 - .gitignore
@@ -20,3 +23,10 @@
 - use of regex in routes /a/ , /.*fly$/
 - Reading the query params in routes
 - Reading the dynamic routes
+
+# Multiple route handlers
+
+- Multiple Route Handlers - Play with code
+- next()
+- next function and errors along with res.send()
+- app.use("/route", rH, [rH2, rH3, rH4])
