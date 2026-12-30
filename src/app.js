@@ -4,24 +4,31 @@ const User = require("./models/user");
 
 const app = express();
 
+app.use(express.json());
+
 app.post("/signup", async (req, res) => {
-  const userObj = {
-    first_name: "Faiz",
-    last_name: "Saeed",
-    email: "faizsaeed.29@gmail.com",
-    password: "faiz@123",
-  };
+  console.log(req.body);
+
+  const data = req.body;
 
   //Creating new instance of user model
-  const user = new User(userObj);
+  const user = new User(data);
 
   try {
     await user.save();
 
     res.send("User added successfully");
-    
   } catch (err) {
     res.status(400).send("Error saving the user:" + err.message);
+  }
+});
+
+app.get("/feed", async (req, res) => {
+  try {
+    const users = await User.find({});
+    res.send(users);
+  } catch (err) {
+    res.status(400).send("Something went wrong");
   }
 });
 

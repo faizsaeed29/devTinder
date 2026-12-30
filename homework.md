@@ -55,3 +55,11 @@
 - call the connectDb function and connect to the database before server listen
 - Create User Schema and user Model in model folder
 - Create /signup api and post some data
+
+# Diving into APIs
+
+- JS Object vs JSON (difference)
+- Add the express.json middleware to your app
+- Make your POST /signup api dynamic to receive data from the end user
+- Feed api GET /feed - to get all users
+- Create a delete user api
