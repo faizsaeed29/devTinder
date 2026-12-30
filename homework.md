@@ -30,3 +30,8 @@
 - next()
 - next function and errors along with res.send()
 - app.use("/route", rH, [rH2, rH3, rH4])
+- What is Middleware?
+- How Express Js basically handles the requests behind the scene
+- Difference b/w app.use() and app.all()
+- Write a dummy auth for admin
+- Write a dummy auth for user except login

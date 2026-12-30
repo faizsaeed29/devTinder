@@ -1,4 +1,5 @@
-const express = require('express');
+const express = require("express");
+const { adminAuth, userAuth } = require("./middlewares/auth.js");
 
 const app = express();
 
@@ -20,15 +21,27 @@ const app = express();
 // //     res.send("Hello slash")
 // // })
 
-app.use("/user",[(req, res, next)=>{
-    console.log("1st route handler");
-    next();
-    // res.send("1st Response");
-},
-(req, res)=>{
-    res.send("2nd Response");
-}])
+// app.use("/user", [
+//   (req, res, next) => {
+//     console.log("1st route handler");
+//     next();
+//     // res.send("1st Response");
+//   },
+//   (req, res) => {
+//     res.send("2nd Response");
+//   },
+// ]);
 
-app.listen(3000, ()=>{
-    console.log("Server is successfully listening at port 3000")
-})
+app.use("/admin", adminAuth);
+
+app.get("/admin/getAllData", (req, res) => {
+  res.send("Admin All data");
+});
+
+app.get("/user", userAuth, (req, res) => {
+  res.send("User data sent");
+});
+
+app.listen(3000, () => {
+  console.log("Server is successfully listening at port 3000");
+});
