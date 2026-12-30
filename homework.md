@@ -46,3 +46,10 @@
 # Error handlers
 
 - Handle errors using app.use("/",(err, req, res, next)=>{})
+
+# Databases
+
+- Create a free cluster on mongodb
+- Install mongoose
+- Connect your application to the database clusterUrl/dbName
+- call the connectDb function and connect to the database before server listen
