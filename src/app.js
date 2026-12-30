@@ -38,8 +38,15 @@ app.get("/admin/getAllData", (req, res) => {
   res.send("Admin All data");
 });
 
-app.get("/user", userAuth, (req, res) => {
-  res.send("User data sent");
+app.get("/user", userAuth, (req, res, next) => {
+//   res.send("User data sent");
+throw new Error("abcd")
+});
+
+app.use("/", (err, req, res, next) => {
+  if (err) {
+    res.status(500).send("Something went wrong");
+  }
 });
 
 app.listen(3000, () => {

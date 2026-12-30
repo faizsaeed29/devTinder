@@ -1,3 +1,7 @@
+# Important Note
+## app.use() - prefix based matching 
+## app.get(), app.all(), app.post() ..... - use route based matching
+
 # Creating Server using express 
 - Create a repository
 - Initialize the repo
@@ -38,3 +42,7 @@
 - Difference b/w app.use() and app.all()
 - Write a dummy auth for admin
 - Write a dummy auth for user except login
+
+# Error handlers
+
+- Handle errors using app.use("/",(err, req, res, next)=>{})
